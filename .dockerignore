@@ -1,0 +1,18 @@
+.git
+.gitignore
+*.md
+!README.md
+.env
+.env.*
+!.env.example
+.vscode
+.idea
+*.swp
+*.swo
+Dockerfile*
+docker-compose*
+# Go build artifacts
+*.exe
+*.test
+*.out
+vendor/
